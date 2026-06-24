@@ -1,0 +1,44 @@
+{
+  "name": "Appointment",
+  "type": "object",
+  "properties": {
+    "clientId": {
+      "type": "string"
+    },
+    "callerName": {
+      "type": "string"
+    },
+    "callerNumber": {
+      "type": "string"
+    },
+    "appointmentTime": {
+      "type": "string",
+      "format": "date-time"
+    },
+    "duration": {
+      "type": "number"
+    },
+    "notes": {
+      "type": "string"
+    },
+    "status": {
+      "type": "string",
+      "enum": [
+        "scheduled",
+        "completed",
+        "cancelled"
+      ],
+      "default": "scheduled"
+    },
+    "callId": {
+      "type": "string"
+    },
+    "confirmationSentAt": {
+      "type": "string"
+    }
+  },
+  "required": [
+    "clientId",
+    "callerNumber"
+  ]
+}

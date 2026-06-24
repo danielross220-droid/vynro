@@ -1,0 +1,56 @@
+{
+  "name": "Lead",
+  "type": "object",
+  "properties": {
+    "fullName": {
+      "type": "string"
+    },
+    "email": {
+      "type": "string",
+      "format": "email"
+    },
+    "phone": {
+      "type": "string"
+    },
+    "company": {
+      "type": "string"
+    },
+    "businessType": {
+      "type": "string",
+      "enum": [
+        "plumber",
+        "dentist",
+        "hvac",
+        "garage_doors",
+        "roofing",
+        "electrician",
+        "landscaping",
+        "cleaning",
+        "salon",
+        "restaurant",
+        "legal",
+        "medical",
+        "other"
+      ],
+      "default": "other"
+    },
+    "employees": {
+      "type": "string"
+    },
+    "status": {
+      "type": "string",
+      "enum": [
+        "new",
+        "contacted",
+        "converted"
+      ],
+      "default": "new"
+    }
+  },
+  "required": [
+    "fullName",
+    "email",
+    "phone",
+    "company"
+  ]
+}

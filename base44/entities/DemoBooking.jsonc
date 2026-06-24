@@ -1,0 +1,57 @@
+{
+  "name": "DemoBooking",
+  "type": "object",
+  "properties": {
+    "businessName": {
+      "type": "string"
+    },
+    "phoneNumber": {
+      "type": "string"
+    },
+    "email": {
+      "type": "string",
+      "format": "email"
+    },
+    "callsPerMonth": {
+      "type": "string"
+    },
+    "howHeard": {
+      "type": "string"
+    },
+    "preferredDate": {
+      "type": "string",
+      "format": "date"
+    },
+    "preferredTime": {
+      "type": "string"
+    },
+    "timezone": {
+      "type": "string"
+    },
+    "zoomMeetingLink": {
+      "type": "string"
+    },
+    "zoomMeetingId": {
+      "type": "string"
+    },
+    "zoomStartUrl": {
+      "type": "string"
+    },
+    "status": {
+      "type": "string",
+      "enum": [
+        "confirmed",
+        "completed",
+        "cancelled"
+      ],
+      "default": "confirmed"
+    }
+  },
+  "required": [
+    "businessName",
+    "phoneNumber",
+    "email",
+    "preferredDate",
+    "preferredTime"
+  ]
+}

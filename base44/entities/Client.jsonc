@@ -1,0 +1,111 @@
+{
+  "name": "Client",
+  "type": "object",
+  "properties": {
+    "email": {
+      "type": "string",
+      "format": "email"
+    },
+    "plan": {
+      "type": "string",
+      "enum": [
+        "starter",
+        "pro",
+        "agency"
+      ],
+      "default": "starter"
+    },
+    "subscriptionId": {
+      "type": "string"
+    },
+    "orderId": {
+      "type": "string"
+    },
+    "status": {
+      "type": "string",
+      "enum": [
+        "pending_onboarding",
+        "provisioning",
+        "active",
+        "failed",
+        "cancelled"
+      ],
+      "default": "pending_onboarding"
+    },
+    "businessName": {
+      "type": "string"
+    },
+    "industry": {
+      "type": "string",
+      "enum": [
+        "plumber",
+        "dentist",
+        "hvac",
+        "garage_doors",
+        "roofing",
+        "electrician",
+        "landscaping",
+        "cleaning",
+        "salon",
+        "restaurant",
+        "legal",
+        "medical",
+        "other"
+      ]
+    },
+    "services": {
+      "type": "string"
+    },
+    "businessHours": {
+      "type": "string"
+    },
+    "clientPhone": {
+      "type": "string"
+    },
+    "forwardingNumber": {
+      "type": "string"
+    },
+    "phoneNumber": {
+      "type": "string"
+    },
+    "assistantId": {
+      "type": "string"
+    },
+    "vapiAssistantId": {
+      "type": "string"
+    },
+    "vapiPhoneNumberId": {
+      "type": "string"
+    },
+    "vapiNumber": {
+      "type": "string"
+    },
+    "totalCalls": {
+      "type": "number",
+      "default": 0
+    },
+    "answeredCalls": {
+      "type": "number",
+      "default": 0
+    },
+    "missedCalls": {
+      "type": "number",
+      "default": 0
+    },
+    "lastCallerNumber": {
+      "type": "string"
+    },
+    "lastCallAt": {
+      "type": "string"
+    },
+    "provisionedAt": {
+      "type": "string"
+    },
+    "error": {
+      "type": "string"
+    }
+  },
+  "required": [
+    "email"
+  ]
+}

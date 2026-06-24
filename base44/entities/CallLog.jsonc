@@ -1,0 +1,68 @@
+{
+  "name": "CallLog",
+  "type": "object",
+  "properties": {
+    "callId": {
+      "type": "string"
+    },
+    "callerNumber": {
+      "type": "string"
+    },
+    "callerName": {
+      "type": "string"
+    },
+    "businessName": {
+      "type": "string"
+    },
+    "duration": {
+      "type": "number"
+    },
+    "transcript": {
+      "type": "string"
+    },
+    "summary": {
+      "type": "string"
+    },
+    "intent": {
+      "type": "string"
+    },
+    "bookingMade": {
+      "type": "boolean",
+      "default": false
+    },
+    "bookingDetails": {
+      "type": "string"
+    },
+    "status": {
+      "type": "string",
+      "enum": [
+        "completed",
+        "missed",
+        "escalated",
+        "voicemail"
+      ],
+      "default": "completed"
+    },
+    "recordingUrl": {
+      "type": "string"
+    },
+    "startedAt": {
+      "type": "string"
+    },
+    "endedAt": {
+      "type": "string"
+    },
+    "platform": {
+      "type": "string",
+      "enum": [
+        "vapi",
+        "retell",
+        "other"
+      ],
+      "default": "vapi"
+    }
+  },
+  "required": [
+    "callerNumber"
+  ]
+}

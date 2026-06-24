@@ -1,0 +1,33 @@
+{
+  "name": "DemoSignup",
+  "type": "object",
+  "properties": {
+    "email": {
+      "type": "string",
+      "format": "email"
+    },
+    "businessType": {
+      "type": "string",
+      "enum": [
+        "plumber",
+        "dentist",
+        "hvac",
+        "garage_doors",
+        "roofing",
+        "other"
+      ]
+    },
+    "source": {
+      "type": "string",
+      "default": "landing_page"
+    },
+    "emailSent": {
+      "type": "boolean",
+      "default": false
+    }
+  },
+  "required": [
+    "email",
+    "businessType"
+  ]
+}
